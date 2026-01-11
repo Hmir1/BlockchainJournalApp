@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# build outputs
+FrontEnd/build/
+contracts/artifacts/
+contracts/cache/
+
+# macOS junk
+.DS_Store
+__MACOSX/
+._*
+

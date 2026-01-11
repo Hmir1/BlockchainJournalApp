@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.login-container, .gallery-container, .editor-container {
+  padding: 2rem;
+}
+
+input, textarea {
+  margin: 0.5rem;
+  padding: 0.5rem;
+  font-size: 16px;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  font-size: 16px;
+}
+
+ul.doc-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+}
+
+li.doc-item {
+  background: #f0f0f0;
+  margin: 1rem auto;
+  padding: 1rem;
+  width: 60%;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+li.doc-item:hover {
+  background: #dcdcdc;
+}
+
+textarea {
+  width: 90%;
+  font-family: monospace;
+  padding: 1rem;
+  border-radius: 6px;
+}

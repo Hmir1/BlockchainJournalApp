@@ -1,0 +1,32 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.0",
+    "ethers": "^6.15.0"
+  },
+  "name": "blockchain-journal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.0.0",
+    "hardhat": "^2.25.0"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet (just keeping it simple).\"",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "setup:sepolia": "node scripts/setup-sepolia.js",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hmir1/BlockchainJournalApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hmir1/BlockchainJournalApp/issues"
+  },
+  "homepage": "https://github.com/Hmir1/BlockchainJournalApp#readme"
+}
